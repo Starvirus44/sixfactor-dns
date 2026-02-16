@@ -1,0 +1,53 @@
+{
+  "dns_pools": {
+    "telcel": {
+      "name": "DNS Telcel Pool",
+      "description": "Pool de DNS para bypass Telcel - NextDNS",
+      "hostnames": [
+        "3cb32f.dns.nextdns.io",
+        "dcfd4f.dns.nextdns.io",
+        "9f17a3.dns.nextdns.io",
+        "3edc18.dns.nextdns.io",
+        "b1ad22.dns.nextdns.io"
+      ]
+    },
+    "kg": {
+      "name": "DNS KG Pool",
+      "description": "Pool de DNS para KG - Pendiente configurar",
+      "hostnames": [
+        "dns.google"
+      ]
+    },
+    "kiosco": {
+      "name": "DNS Kiosco Pool",
+      "description": "Pool de DNS para Kiosco - Pendiente configurar",
+      "hostnames": [
+        "dns.google"
+      ]
+    },
+    "payjoy": {
+      "name": "DNS Payjoy Pool",
+      "description": "Pool de DNS para Payjoy - Pendiente configurar",
+      "hostnames": [
+        "dns.google"
+      ]
+    },
+    "macro": {
+      "name": "DNS Macro Pool",
+      "description": "Pool de DNS para Macro - Pendiente configurar",
+      "hostnames": [
+        "dns.google"
+      ]
+    },
+    "generico": {
+      "name": "DNS Genérico",
+      "description": "DNS público genérico de Google",
+      "hostnames": [
+        "dns.google"
+      ]
+    }
+  },
+  "version": "3.0",
+  "last_updated": "2024-02-16",
+  "notas": "DNS Telcel configurado con 5 NextDNS. Se selecciona uno al azar al hacer clic."
+}
